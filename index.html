@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amber Mehak — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+  <meta name="theme-color" content="#2b6cb0">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Amber Mehak</a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-outline" href="assets/Amber_Mehak_CV.pdf" download>Download CV</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Amber Mehak</span></h1>
+        <p class="lead">Final-year Public Administration student • UI & Graphic Designer • Web portfolio</p>
+
+        <p class="hero-actions">
+          <a class="btn" href="#work">See My Work</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </p>
+
+        <div class="social-row">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener">X</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- replace with your exported Canva image -->
+        <img src="assets/images/hero-placeholder.png" alt="Amber Mehak" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I am a final-year student in Public Administration at Sindh University. I specialise in graphic design and am building web portfolios using HTML/CSS and GitHub Pages. I love clean designs that are easy to use.</p>
+          <ul class="bullets">
+            <li>Graphic design (Canva, Adobe)</li>
+            <li>Web basics: HTML, CSS</li>
+            <li>Public administration projects & presentations</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="assets/images/about-placeholder.png" alt="About Amber" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO -->
+  <section id="work" class="section work">
+    <div class="container">
+      <h2>Portfolio</h2>
+
+      <div class="cards">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="assets/images/work1.png" alt="Project 1">
+          <div class="card-body">
+            <h3>Project Title</h3>
+            <p>Short description of the project — replicate from your Canva layout.</p>
+            <a class="btn btn-sm" href="#" target="_blank" rel="noopener">View</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="assets/images/work2.png" alt="Project 2">
+          <div class="card-body">
+            <h3>Project Title</h3>
+            <p>Short description here.</p>
+            <a class="btn btn-sm" href="#" target="_blank" rel="noopener">View</a>
+          </div>
+        </article>
+
+        <!-- Add more cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Contact</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Want the same design recreated or have a project? Send me a message.</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:mehakjatoi4@gmail.com">mehakjatoi4@gmail.com</a></li>
+            <li><strong>Phone:</strong> +92-XXXXXXXXXX</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form" method="POST" action="https://formspree.io/f/your-form-id">
+          <!-- Replace the action URL with your Formspree form endpoint -->
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+
+          <div class="form-row">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Amber Mehak — All rights reserved.</p>
+      <p class="footer-rights">Built with ❤ • <a href="#" target="_blank">Canva-style design</a></p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
