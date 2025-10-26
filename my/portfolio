@@ -1,0 +1,13 @@
+my-portfolio/
+├─ index.html
+├─ styles/
+│  └─ style.css
+├─ scripts/
+│  └─ main.js
+└─ assets/
+   └─ images/
+      ├─ hero-placeholder.png
+      ├─ about-placeholder.png
+      ├─ work1.png
+      └─ work2.png
+   └─ Amber_Mehak_CV.pdf
